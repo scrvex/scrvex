@@ -6,7 +6,12 @@ A product needs a whole team. There were two of us, so I built the rest with AI.
 
 [![Watch the one-minute story](media/promo_en.webp)](https://github.com/scrvex/scrvex/blob/main/media/promo_en.mp4)
 
-▶ [Watch the story in one minute](https://github.com/scrvex/scrvex/blob/main/media/promo_en.mp4) · [Українською](https://github.com/scrvex/forge-harness/blob/main/docs/media/promo_ua.mp4)
+| | |
+|---|---|
+| 🎬 **Film** | one minute: [English](https://github.com/scrvex/scrvex/blob/main/media/promo_en.mp4) · [Українською](https://github.com/scrvex/forge-harness/blob/main/docs/media/promo_ua.mp4) |
+| 🎞 **Case deck** | 9 slides, 2 minutes, in Ukrainian: [PDF](https://github.com/scrvex/forge-harness/blob/main/presentation.pdf) |
+| 🛒 **Product** | [meshease.io](https://meshease.io), on sale since December 2026 |
+| ⚙️ **AI system** | [Forge](https://github.com/scrvex/forge-harness): how it works, with the code and 498 tests |
 
 My co-founder writes a plugin that makes one of the hardest tools in Adobe Illustrator easier. Product, marketing and the whole path to purchase are mine.
 
@@ -32,7 +37,12 @@ I design and set the tasks, AI agents write the code, I check the result and rel
 
 ## What came of it
 
-40 people paid before the store opened, with no ads. In 2 months the two of us had a site, checkout and an app ready for sale.
+| Number | What it means |
+|---|---|
+| **40 people paid** | in 6 weeks on Patreon, before the store opened and with no ads |
+| **2 months** | for the two of us to get a site, checkout and an app ready for sale |
+| **10 of 28** | questions about gradient meshes where Google AI Mode names MeshEase, up from 6 two weeks earlier; 4 of them already contain the name |
+| **19 videos** | made by the production line, without a video editor |
 
 ![Some of the videos made by the production line](media/videos.jpg)
 
@@ -69,7 +79,14 @@ Before MeshEase I was a Marketing Manager at Terykon Games, a game dev startup i
 - **Економіка:** фінмодель із ціною, комісіями й вартістю залучення. Кожен канал має межу витрат і правило, коли його зупинити
 - **Маркетинг:** SEO, листи й аналітика від візиту до оплати працюють, реклама та партнерська програма підготовлені
 
-40 людей заплатили ще до відкриття магазину, без реклами. Сайт, оплата й застосунок були готові за 2 місяці.
+**Що вийшло**
+
+- **40 людей заплатили** за 6 тижнів на Patreon, до відкриття магазину й без реклами
+- **2 місяці** знадобилось двом людям, щоб підготувати до продажу сайт, оплату й застосунок
+- **У 10 із 28** запитань про градієнтні сітки Google AI Mode називає MeshEase, два тижні тому було 6; у 4 запитаннях назва вже є
+- **19 роликів** зробив конвеєр, без монтажера
+
+Презентація кейсу, 9 слайдів: [PDF](https://github.com/scrvex/forge-harness/blob/main/presentation.pdf)
 
 Київ або віддалено · [Telegram](https://t.me/scrvex) · [LinkedIn](https://www.linkedin.com/in/demyd-yatskin)
 </details>
